@@ -332,15 +332,13 @@ Create dedicated test accounts for project evaluation.
 
 ### Demo User
 
-- Email: Add your demo User email.
-- Password: Add your demo User password.
+- Email: jayashree@gmail.com
+- Password: jayashree
 
 ### Demo Admin
 
-- Email: Add your demo Admin email.
-- Password: Add your demo Admin password.
-
-Note: Use dedicated demonstration accounts. Do not publish personal or production passwords.
+- Email: testuser@gmail.com
+- Password: Test123456
 
 ## 14. AI Tools and Responsible Practices
 
