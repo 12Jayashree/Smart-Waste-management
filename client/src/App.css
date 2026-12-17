@@ -1,0 +1,68 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f8f4;
+  color: #243b2d;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.app h1 {
+  color: #237a45;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.app > p {
+  color: #647568;
+  font-size: 18px;
+  margin-bottom: 35px;
+}
+
+.welcome {
+  background: white;
+  padding: 45px;
+  width: 100%;
+  max-width: 550px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.welcome h2 {
+  color: #237a45;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.welcome p {
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.welcome button {
+  background: #237a45;
+  color: white;
+  border: none;
+  padding: 13px 30px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.welcome button:hover {
+  background: #185c32;
+}

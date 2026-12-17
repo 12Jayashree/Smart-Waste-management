@@ -1,0 +1,108 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.report-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: #f0f7f1;
+  font-family: Arial, sans-serif;
+}
+
+.report-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(30, 80, 45, 0.10);
+}
+
+.report-icon {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.report-card h1 {
+  text-align: center;
+  color: #205d38;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.report-subtitle {
+  text-align: center;
+  color: #718076;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.report-group {
+  margin-bottom: 20px;
+}
+
+.report-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #344b3b;
+}
+
+.report-group input,
+.report-group textarea,
+.report-group select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #d5e1d8;
+  border-radius: 8px;
+  outline: none;
+  background: #fcfefc;
+  color: #243b2d;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+.report-group input:focus,
+.report-group textarea:focus,
+.report-group select:focus {
+  border-color: #27864b;
+  box-shadow: 0 0 0 3px rgba(39, 134, 75, 0.10);
+}
+
+.report-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.report-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #27864b;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.report-button:hover {
+  background: #1d6839;
+}
+
+@media (max-width: 480px) {
+  .report-card {
+    padding: 25px 20px;
+  }
+
+  .report-card h1 {
+    font-size: 24px;
+  }
+}

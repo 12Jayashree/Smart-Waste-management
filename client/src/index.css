@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #f8fbf8 0%, #edf5ef 48%, #f9fbf9 100%);
+  color: #243b2d;
+  line-height: 1.5;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+a {
+  color: inherit;
+}
+
+.page-eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #27864b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.form-message {
+  margin: 14px 0;
+  padding: 11px 13px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.error-message {
+  color: #963c35;
+  background: #fff0ee;
+}
+
+.success-message {
+  color: #21643b;
+  background: #eaf5ec;
+}
+
+.loading-message {
+  padding: 24px 0;
+  color: #68796d;
+}
+
+.report-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 11px;
+  border-radius: 30px;
+  background: #fff4dc;
+  color: #926519;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.status-in-progress {
+  background: #e8f2f8;
+  color: #347194;
+}
+
+.status-collected {
+  background: #e5f3e8;
+  color: #267343;
+}
+
+.waste-type {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 5px;
+  background: #edf5ef;
+  color: #54715c;
+  font-size: 11px;
+  font-weight: 700;
+}
