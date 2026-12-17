@@ -1,5 +1,7 @@
-
-const API_BASE = 'http://127.0.0.1:5000/api';
+const API_BASE =
+  process.env.NODE_ENV === 'production'
+    ? 'https://smart-waste-management-i9vo.onrender.com/api'
+    : 'http://127.0.0.1:5000/api';
 
 export async function apiRequest(path, { token, ...options } = {}) {
   const headers = {
@@ -23,7 +25,7 @@ export async function apiRequest(path, { token, ...options } = {}) {
     });
   } catch (error) {
     throw new Error(
-      'Cannot connect to backend. Please check whether server is running on port 5000.'
+      'Cannot connect to backend. Please check whether server is running.'
     );
   }
 
