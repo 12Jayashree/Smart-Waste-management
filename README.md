@@ -378,6 +378,13 @@ The project demonstrates the practical application of MERN Stack technologies, R
 
 The system aims to support better waste management and cleaner communities.
 
+Screenshot<img width="1111" height="917" alt="Screenshot 2026-12-17 091021" src="https://github.com/user-attachments/assets/e2c5d67c-9deb-4715-8d1e-5e6affc00123" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 184510" src="https://github.com/user-attachments/assets/2f13ca5a-b306-4877-a10c-205dad7071ce" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 184436" src="https://github.com/user-attachments/assets/9ea3f08b-28c2-49af-9988-4cdc03e1c7e8" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 184238" src="https://github.com/user-attachments/assets/25744cbd-afd3-41fb-9b51-f8d78d4544c3" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 135040" src="https://github.com/user-attachments/assets/0e177940-def9-468d-b3e6-0f0192bf7962" />
+
+
 ---
 
 **Project Developed by Jayashree P O**
