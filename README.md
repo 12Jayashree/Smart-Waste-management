@@ -1,4 +1,4 @@
-# GreenTrack – Smart Waste Management System
+# GreenTrack - Smart Waste Management System
 
 **Developed by:** Jayashree P O
 
@@ -28,8 +28,8 @@ The main objective is to improve waste reporting, simplify waste collection moni
 - Secure logout.
 - Submit garbage reports.
 - View personal waste reports.
-- Edit reports while the status is Reported.
-- Delete reports while the status is Reported.
+- Edit reports while their status is Reported.
+- Delete reports while their status is Reported.
 - Track current report status.
 
 ### Admin Features
@@ -76,10 +76,11 @@ The main objective is to improve waste reporting, simplify waste collection moni
 - Visual Studio Code
 - Postman
 - MongoDB Atlas
-- Git and GitHub
+- Git
+- GitHub
 - Render
 - Vercel
-
+- AI-assisted development tools
 
 ## 5. Project Structure
 
@@ -115,7 +116,7 @@ Smart-Waste-management/
 
 ## 6. Database Design
 
-MongoDB is used as the database, and Mongoose is used for schema design and validation.
+MongoDB Atlas is used as the cloud database, and Mongoose is used for schema design and validation.
 
 ### User Collection
 
@@ -154,33 +155,39 @@ The reportedBy field is automatically assigned using the authenticated user's ID
 
 ## 8. API Documentation
 
-**Backend Base URL:**
+### Backend Base URL
 
-https://smart-waste-management-i9vo.onrender.com
+`https://smart-waste-management-i9vo.onrender.com`
 
-### Health Check
+### Backend Health Check
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | /api/health | Check backend availability |
+[Click here to check Backend Status](https://smart-waste-management-i9vo.onrender.com/api/health)
+
+Expected response:
+
+```json
+{
+  "status": "ok"
+}
+```
 
 ### Authentication APIs
 
-| Method | Endpoint | Description |
+| Method | API Endpoint | Description |
 |---|---|---|
-| POST | /api/auth/register | Register a new user |
-| POST | /api/auth/login | Login User or Admin |
+| POST | `/api/auth/register` | Register a new user |
+| POST | `/api/auth/login` | Login User or Admin |
 
 ### User Waste Report APIs
 
-All report routes require a valid JWT token.
+All report APIs require a valid JWT token.
 
-| Method | Endpoint | Description |
+| Method | API Endpoint | Description |
 |---|---|---|
-| POST | /api/reports | Submit a waste report |
-| GET | /api/reports/my-reports | View personal reports |
-| PATCH | /api/reports/:id | Edit personal report |
-| DELETE | /api/reports/:id | Delete personal report |
+| POST | `/api/reports` | Submit a waste report |
+| GET | `/api/reports/my-reports` | View personal reports |
+| PATCH | `/api/reports/:id` | Edit personal report |
+| DELETE | `/api/reports/:id` | Delete personal report |
 
 Users can edit or delete only their own reports while the status is Reported.
 
@@ -188,17 +195,19 @@ Users can edit or delete only their own reports while the status is Reported.
 
 All Admin APIs require a valid JWT token and Admin role.
 
-| Method | Endpoint | Description |
+| Method | API Endpoint | Description |
 |---|---|---|
-| GET | /api/admin/reports | View all waste reports |
-| GET | /api/admin/reports?status=Reported | Filter reports by status |
-| GET | /api/admin/stats | View report statistics |
-| PATCH | /api/admin/reports/:id/status | Update report status |
-| DELETE | /api/admin/reports/:id | Delete a report |
+| GET | `/api/admin/reports` | View all waste reports |
+| GET | `/api/admin/reports?status=Reported` | Filter reports by status |
+| GET | `/api/admin/stats` | View report statistics |
+| PATCH | `/api/admin/reports/:id/status` | Update report status |
+| DELETE | `/api/admin/reports/:id` | Delete a report |
 
-Admin status progression:
+### Report Status Progression
 
 Reported → In Progress → Collected
+
+**Note:** API endpoints are tested using Postman with the correct HTTP method, request body and authentication token. They are not standalone website pages.
 
 ## 9. Environment Variables
 
@@ -216,7 +225,8 @@ ADMIN_EMAIL=your_admin_email
 ADMIN_PASSWORD=your_admin_password
 ```
 
-**Security Note:**
+### Security Note
+
 - Never upload the actual `.env` file to GitHub.
 - Do not share MongoDB credentials or JWT secrets.
 - Use secure passwords for Admin accounts.
@@ -235,12 +245,14 @@ ADMIN_PASSWORD=your_admin_password
 
 ```bash
 git clone https://github.com/12Jayashree/Smart-Waste-management.git
+
+cd Smart-Waste-management
 ```
 
 ### Step 2: Backend Setup
 
 ```bash
-cd Smart-Waste-management/server
+cd server
 npm install
 ```
 
@@ -252,9 +264,9 @@ Start the backend:
 npm run dev
 ```
 
-Backend runs at:
+Local backend address:
 
-http://localhost:5000
+`http://localhost:5000`
 
 ### Step 3: Create Admin Account
 
@@ -266,14 +278,12 @@ Run:
 npm run seed:admin
 ```
 
-This creates or updates the configured Admin account.
-
 ### Step 4: Frontend Setup
 
 Open another terminal:
 
 ```bash
-cd Smart-Waste-management/client
+cd client
 npm install
 ```
 
@@ -283,25 +293,23 @@ Start the frontend:
 npm run dev
 ```
 
-Frontend runs at:
+Local frontend address:
 
-http://127.0.0.1:5173
+`http://127.0.0.1:5173`
 
-## 11. Deployment
+## 11. Deployment Links
 
-The application is deployed using cloud hosting platforms.
+### Frontend - Vercel
 
-### GitHub – Source Code
+**Live Application URL:**https://smart-waste-management-frontend-1rdje92rn-12jayashree.vercel.app
 
-https://github.com/12Jayashree/Smart-Waste-management
+### Backend - Render
 
-### Render – Backend Hosting
+[Open GreenTrack Backend Health Check](https://smart-waste-management-i9vo.onrender.com/api/health)
 
-https://smart-waste-management-i9vo.onrender.com
+### Source Code - GitHub
 
-### Vercel – Frontend Hosting
-
-https://smart-waste-management-frontend-3um22cke5-12jayashree.vercel.app
+[Open GreenTrack GitHub Repository](https://github.com/12Jayashree/Smart-Waste-management)
 
 ### Database
 
@@ -309,31 +317,31 @@ MongoDB Atlas is used for cloud database management.
 
 ## 12. Testing
 
-The application was tested through frontend functionality and API testing.
+The application was tested using Postman and the deployed web application.
 
-The following functionalities were tested:
+The following functionalities were verified:
 
 - User registration and login.
 - Admin login.
 - Waste report submission.
-- View personal reports.
-- Admin view all users' reports.
-- Update report status.
-- Verify updated status after refreshing the dashboard.
-- Admin Dashboard functionality.
+- Viewing personal reports.
+- Admin viewing all users' reports.
+- Filtering reports by status.
+- Updating report status.
+- Deleting reports.
+- Viewing report statistics.
+- Verifying updated status after refreshing the dashboard.
 - Frontend and backend integration.
-- Live deployment and page refresh.
-
-Postman API tests should cover all implemented endpoints, including validation and authentication cases.
+- Deployment and page refresh.
 
 ## 13. Demo Login Credentials
 
-Create dedicated test accounts for project evaluation.
+Dedicated test accounts are provided for project evaluation.
 
 ### Demo User
 
-- Email: jayashree@gmail.com
-- Password: jayashree
+- Email: ADD_DEMO_USER_EMAIL
+- Password: ADD_DEMO_USER_PASSWORD
 
 ### Demo Admin
 
@@ -342,7 +350,7 @@ Create dedicated test accounts for project evaluation.
 
 ## 14. AI Tools and Responsible Practices
 
-AI tools were used to support development, debugging and documentation.
+AI-assisted development was used for code generation, debugging and documentation.
 
 ### Sample AI Prompts
 
@@ -350,7 +358,7 @@ AI tools were used to support development, debugging and documentation.
 
 "Create Mongoose schemas for User and Waste Report with proper validation using Node.js and Express."
 
-Verification: Reviewed the schema fields and checked user registration and report creation.
+Verification: Reviewed the schema fields and tested user registration and report creation.
 
 **Prompt 2: Authentication and Role-Based Access**
 
@@ -360,13 +368,23 @@ Verification: Checked login, authentication and role-based access functionality.
 
 **Prompt 3: Frontend and Backend Integration**
 
-"Help connect the React frontend with the Express backend using Fetch API and troubleshoot deployment issues."
+"Connect the React frontend with the Express backend using Fetch API and help troubleshoot deployment issues."
 
 Verification: Tested report submission, Admin Dashboard, status updates and the deployed application.
 
 AI-generated suggestions were reviewed, corrected when necessary and tested before being included in the project.
 
-## 15. Conclusion
+## 15. Application Screenshots
+
+Add the actual application screenshots below each heading using GitHub's image upload feature.
+
+screenshot  <img width="1894" height="978" alt="Screenshot 2026-12-17 213054" src="https://github.com/user-attachments/assets/a122dd18-180b-454c-8391-d6c7dd11cc85" />
+<img width="1903" height="969" alt="Screenshot 2026-12-17 213152" src="https://github.com/user-attachments/assets/babac00b-6f7a-416c-97e7-26b16d08dd14" />
+<img width="1907" height="974" alt="Screenshot 2026-12-17 213207" src="https://github.com/user-attachments/assets/c6003f52-b520-47eb-bf35-309467b89d21" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 213255" src="https://github.com/user-attachments/assets/dde150af-5cf6-4131-954a-0e5af6d5db3a" />
+
+
+## 16. Conclusion
 
 The GreenTrack Smart Waste Management System provides an efficient platform for reporting garbage problems and monitoring waste collection activities.
 
@@ -375,13 +393,6 @@ It allows users to submit reports and track their status, while administrators c
 The project demonstrates the practical application of MERN Stack technologies, REST API development, database management, authentication, role-based access control and cloud deployment.
 
 The system aims to support better waste management and cleaner communities.
-
-Screenshot<img width="1111" height="917" alt="Screenshot 2026-12-17 091021" src="https://github.com/user-attachments/assets/e2c5d67c-9deb-4715-8d1e-5e6affc00123" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-17 184510" src="https://github.com/user-attachments/assets/2f13ca5a-b306-4877-a10c-205dad7071ce" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-17 184436" src="https://github.com/user-attachments/assets/9ea3f08b-28c2-49af-9988-4cdc03e1c7e8" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-17 184238" src="https://github.com/user-attachments/assets/25744cbd-afd3-41fb-9b51-f8d78d4544c3" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-17 135040" src="https://github.com/user-attachments/assets/0e177940-def9-468d-b3e6-0f0192bf7962" />
-
 
 ---
 
