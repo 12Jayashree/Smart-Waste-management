@@ -79,7 +79,7 @@ The main objective is to improve waste reporting, simplify waste collection moni
 - Git and GitHub
 - Render
 - Vercel
-- ChatGPT
+
 
 ## 5. Project Structure
 
@@ -301,7 +301,7 @@ https://smart-waste-management-i9vo.onrender.com
 
 ### Vercel – Frontend Hosting
 
-**Live Application:** Add your actual Vercel Production URL here.
+https://smart-waste-management-frontend-3um22cke5-12jayashree.vercel.app
 
 ### Database
 
